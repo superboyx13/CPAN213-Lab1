@@ -16,7 +16,7 @@ This is my first React Native application created for CPAN 213 course.
 - Course goals section
 - Custom styling with StyleSheet
 ## Development Environment
-- Node.js: [version]
-- React Native: [version]
-- Android Studio: [version]
-- VS Code: [version]
+- Node.js: v23.7.0
+- React Native: 20.0.0
+- Android Studio: 1.3.7
+- VS Code: Version: 1.103.2
